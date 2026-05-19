@@ -22,7 +22,7 @@ class _HomeWebState extends State<HomeWeb> {
         iconTheme: IconThemeData(size: 15, color: Colors.black),
       ),
       body: Container(
-        height: 200,
+        height: 500,
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -37,7 +37,7 @@ class _HomeWebState extends State<HomeWeb> {
                 child: CircleAvatar(
                   radius: 100,
                   backgroundColor: Colors.white,
-                  backgroundImage: AssetImage("assets/wolverine.jpg"),
+                  backgroundImage: AssetImage("ggs.png"),
                 ),
               ),
             ),
@@ -47,22 +47,33 @@ class _HomeWebState extends State<HomeWeb> {
                 color: Colors.teal,
                 borderRadius: BorderRadius.all(Radius.circular(20)),
               ),
-              child: Column(
-                children: [
+              child: Center(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
                   Text(
-                    "KFC",
+                    "Fernando Jocevine",
                     style: GoogleFonts.bonaNova(
                       fontSize: 80,
                       decoration: TextDecoration.underline,
                     ),
                   ),
                   Text(
-                    "Jagonya Ayam !!",
+                    "NIM: 23110018",
+                    style: GoogleFonts.vastShadow(fontSize: 40),
+                  ),
+                  Text(
+                    "Jurusan: Sistem dan Teknik Informatika",
+                    style: GoogleFonts.vastShadow(fontSize: 40),
+                  ),
+                  Text(
+                    "Kelas: Sore",
                     style: GoogleFonts.vastShadow(fontSize: 40),
                   ),
                 ],
               ),
             ),
+            )
           ],
         ),
       ),
